@@ -1,0 +1,7 @@
+.form-page {
+  max-width: 640px;
+}
+
+.form-card {
+  padding: var(--space-6);
+}

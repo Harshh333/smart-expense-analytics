@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Color tokens */
+  --color-bg: #0f1014;
+  --color-surface: #1a1b23;
+  --color-surface-raised: #21222c;
+  --color-border: #2c2d38;
+  --color-gold: #f2c744;
+  --color-gold-dim: #8a7430;
+  --color-text: #e8e6e1;
+  --color-text-muted: #6b6f76;
+  --color-text-faint: #4a4d56;
+  --color-red: #e5484d;
+  --color-red-dim: rgba(229, 72, 77, 0.15);
+  --color-green: #3fb68b;
+  --color-green-dim: rgba(63, 182, 139, 0.15);
+
+  /* Category accent colors (for charts) */
+  --cat-1: #f2c744;
+  --cat-2: #3fb68b;
+  --cat-3: #5b8def;
+  --cat-4: #e5484d;
+  --cat-5: #c77dff;
+  --cat-6: #ff9f6b;
+  --cat-7: #4ec9e0;
+  --cat-8: #e879a8;
+  --cat-9: #9aa05c;
+  --cat-10: #d4a373;
+  --cat-11: #7c9eff;
+  --cat-12: #f28f3b;
+  --cat-13: #6fd6a8;
+  --cat-14: #cf9ee0;
+  --cat-15: #8fa7b3;
+  --cat-16: #b0b4bb;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(242, 199, 68, 0.06), transparent);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-feature-settings: 'tnum' 1;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(242, 199, 68, 0.25);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-faint);
+}
+
+/* Focus visibility for accessibility */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
